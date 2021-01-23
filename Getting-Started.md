@@ -65,7 +65,8 @@ file:///path/to/folder/a/1233.cpp
 4: 源码后缀名
 ```
 
-保存这个文件，然后试着提交一道  `A+B Problem` 来验证一下是否成功吧！
+保存这个文件，按下 `Ctrl + R` 或者 `Ctrl + Shift + P` 执行 `Developer: Reload Window` 来重新载入 VSCode。  
+然后试着提交一道  `A+B Problem` 来验证一下是否成功吧！
 
 ## 调试功能配置
 
