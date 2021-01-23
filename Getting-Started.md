@@ -11,7 +11,7 @@ OJ-Assistant 的原则是一个工作区对应一个 OJ 服务器。 在使用�
 
 > Tip: 对于 Windows 用户，可以右键文件夹，然后选择 `通过 Code 打开`。
 
-在目录下新建一个名为 `.ojassistantconfig.json`，然后按照以下格式填写：
+在目录下新建一个名为 `.ojassistconfig.json`，然后按照以下格式填写：
 
 ```json
 {
