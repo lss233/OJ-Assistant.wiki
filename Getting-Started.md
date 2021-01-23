@@ -1,4 +1,3 @@
-# 安装及使用
 ## 安装插件
 **方法一： 通过 VSCode 安装**
 1. 打开 VSCode，在 `Extensions` 中输入 `OJ Assistant`。
