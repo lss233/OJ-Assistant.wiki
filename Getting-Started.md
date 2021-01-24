@@ -188,6 +188,10 @@ file:///path/to/folder/a/1233.cpp
     ]
 }
 ```
+其中，起到作用的一行是：
+```json
+            "args": ["-D", "-DDEBUG=true","-g", "${file}", "-o", "${fileDirname}/${fileBasenameNoExtension}", "<",  "${command:ojassist.dataFile}"],
+```
 
 `.vscode/tasks.json`:
 
@@ -316,6 +320,10 @@ file:///path/to/folder/a/1233.cpp
     ],
     "version": "2.0.0"
 }
+```
+其中，起到作用的一行是：
+```json
+            "command": "java -agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=5006 Main < ${command:ojassist.dataFile}",
 ```
 
 >  Tip: 这份示例基于 Ubuntu 系统，支持 Java 和 G++。您可能需要修改其中 gdb, g++ 和 javac 的位置。
