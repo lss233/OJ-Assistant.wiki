@@ -11,14 +11,15 @@ OJ-Assistant 的原则是一个工作区对应一个 OJ 服务器。 在使用�
 
 > Tip: 对于 Windows 用户，可以右键文件夹，然后选择 `通过 Code 打开`。
 
-在目录下新建一个名为 `.ojassistconfig.json`，然后按照以下格式填写：
+在目录下新建一个名为 `.ojassistconfig.json`，
+然后按照下面这份 **示例** 来改：
 
 ```json
 {
-    "backend": "OJ名称",
+    "backend": "把这里修改为你的OJ名称",
     "credentials": {
-        "username": "登录用户名",
-        "password": "密码"
+        "username": "把这里修改为登录用户名",
+        "password": "把这里修改为你的密码"
     },
     "pathParseRule": {
         "contestProblem": "c\\/(\\w+)\\/(\\w+)[\\.\\w]*\\.(\\w+)$",
@@ -42,7 +43,8 @@ OJ名称，目前支持的 OJ 有：
 
 路径解析正则表达式。 `contestProblem` 和 `normalProblem`分别代表的是比赛题目和在问题集中题目的解析规则。
 
-您可以在[这里](https://regex.godcheese.com/)测试您输入的正则表达式是否正确。 别忘了转义 `\` 为 `\\` 喔！
+您可以在[这里](https://regex.godcheese.com/)测试您输入的正则表达式是否正确。 
+> Tip: 别忘了转义 `\` 为 `\\` ！
 
 示例中的规则可以匹配以下格式的文件路径：
 
@@ -135,9 +137,15 @@ file:///path/to/folder/a/1233.cpp
             g.cpp
 ```
 
-如果你对正则表达式一头雾水的话，可以不去改它，按照最前面的示例来填，然后参考上面的规则来组织你的文件就好了。  
+#### 不是，你到底在说啥啊？
 
-保存这个文件，按下 `Ctrl + R` 或者 `Ctrl + Shift + P` 执行 `Developer: Reload Window` 来重新载入 VSCode。  
+如果你完全不知道正则表达式是个啥，或者看了前面一大票文字感到有点难受，那么可以参考下面的做法：  
+
+直 接 跳 过。
+
+按照示例的那份配置，你只要知道在 `a` 文件夹下放平时做的题目， `c` 文件夹下放比赛的文件夹，里面放比赛题目就行。
+
+保存这个文件，按下 <kbd>Ctrl</kbd> + <kbd>R</kbd> 或者 <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd> 执行 `Developer: Reload Window` 来重新载入 VSCode。  
 然后试着提交一道  `A+B Problem` 来验证一下是否成功吧！
 
 ## 调试功能配置
@@ -330,7 +338,7 @@ file:///path/to/folder/a/1233.cpp
 >
 > Tip2: 如果您不需要 Java ，可以把与 Java有关的代码删掉。
 
-接下来，对着源码按下 `F5` ，就可以在终端看见测试结果了。
+接下来，对着源码按下 <kbd>F5</kbd> ，就可以在终端看见测试结果了。
 
 
 
