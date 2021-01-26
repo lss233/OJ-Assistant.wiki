@@ -316,7 +316,7 @@ OJ-Assistant 提供了 `ojassist.dataFile` 命令来告诉 VSCode 当前打开�
 int main()
 {
     #ifdef OJ_ASSISTANT_DATA_INPUT
-    stdin = freopen("OJ_ASSISTANT_DATA_INPUT", "r", stdin); // 从 OJ-Assistant 读取输入数据
+    freopen("OJ_ASSISTANT_DATA_INPUT", "r", stdin); // 从 OJ-Assistant 读取输入数据
     #endif
     // 好了，该干啥干啥
 }
