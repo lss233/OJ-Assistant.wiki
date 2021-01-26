@@ -320,7 +320,7 @@ int main()
     #endif
     // 好了，该干啥干啥
     #ifdef OJ_ASSISTANT_DATA_INPUT
-    getchar(); // 按任意键退出
+    getchar(); // 按任意键退出，你也可以 system("pause");
     #endif
 }
 ```
