@@ -319,6 +319,9 @@ int main()
     freopen("OJ_ASSISTANT_DATA_INPUT", "r", stdin); // 从 OJ-Assistant 读取输入数据
     #endif
     // 好了，该干啥干啥
+    #ifdef OJ_ASSISTANT_DATA_INPUT
+    getchar(); // 按任意键退出
+    #endif
 }
 ```
 
